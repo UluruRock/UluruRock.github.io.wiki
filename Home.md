@@ -1,5 +1,4 @@
-# 人生逆境
-
+``人生逆境
 
      我们每个人都可能有环境不好，遭遇坎坷，工作辛苦的时候。说得严重一点，几乎可以说，在我们每个人降生到这个世界以前，就被注定了要背负起经历各种困难折磨的命运。
 ![](https://github.com/UluruRock/UluruRock.github.io/raw/master/resouce/20170216142503.jpg)
@@ -25,3 +24,11 @@
 ![](https://github.com/UluruRock/UluruRock.github.io/raw/master/resouce/20170216142729.jpg)
 
 ![](https://github.com/UluruRock/UluruRock.github.io/raw/master/resouce/20170216142733.jpg)
+        <div class="row text-center">
+            <div class="col-lg-12">
+                <p>Copyright &copy; Your Website 2016 <a href="mailto:Legolasli@qiyi.com" class="social-link-item"
+                                                         target="_blank"><i class="fa fa-fw fa-envelope"></i>
+                    Legolasli@qiyi.com </a> <i class="fa fa-fw fa-tty"></i> 8996
+                </p>
+            </div>
+        </div>
